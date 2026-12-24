@@ -1,0 +1,7 @@
+{
+  "uuid": "powermenu@local",
+  "name": "Power Menu",
+  "description": "Hold-to-confirm power overlay",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.powermenu"
+}

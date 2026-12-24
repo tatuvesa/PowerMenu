@@ -1,0 +1,8 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.powermenu" path="/org/gnome/shell/extensions/powermenu/">
+    <key name="toggle-menu" type="as">
+      <default><![CDATA[['<Super>x']]]></default>
+      <summary>Open the power menu</summary>
+    </key>
+  </schema>
+</schemalist>

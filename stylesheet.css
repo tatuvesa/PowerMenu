@@ -1,0 +1,5 @@
+.powermenu-overlay { background-color: rgba(0, 0, 0, 0.75); }
+.powermenu-tile { width: 140px; padding: 18px 14px 12px; border-radius: 16px; background-color: #303030; color: #ffffff; }
+.powermenu-tile:hover { background-color: #444444; }
+.powermenu-number { font-size: 1.4em; font-weight: bold; }
+.powermenu-fill { height: 6px; border-radius: 3px; background-color: #3584e4; }
